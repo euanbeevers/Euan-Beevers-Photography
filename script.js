@@ -41,7 +41,7 @@ function renderGallery() {
     const button = document.createElement('button');
     button.className = 'gallery-card';
     button.type = 'button';
-    button.innerHTML = `<img loading="lazy" src="assets/thumbs/${encodeURIComponent(p.file)}" alt="${escapeHTML(p.title)}"><span class="card-overlay"><span><span class="card-title">${escapeHTML(item.type === 'series' ? 'Dusk — alternate edits' : p.title)}</span><span class="card-category">${escapeHTML(item.category)}${item.type === 'series' ? ' · ' + item.photos.length + ' EDITS' : ''}</span></span></span>${item.type === 'series' ? '<span class="series-pill">EDITING SERIES</span>' : ''}`;
+    button.innerHTML = `<img loading="lazy" src="thumbs/${encodeURIComponent(p.file)}" alt="${escapeHTML(p.title)}"><span class="card-overlay"><span><span class="card-title">${escapeHTML(item.type === 'series' ? 'Dusk — alternate edits' : p.title)}</span><span class="card-category">${escapeHTML(item.category)}${item.type === 'series' ? ' · ' + item.photos.length + ' EDITS' : ''}</span></span></span>${item.type === 'series' ? '<span class="series-pill">EDITING SERIES</span>' : ''}`;
     button.addEventListener('click', () => openLightbox(item.photos, 0));
     gallery.appendChild(button);
   });
@@ -55,7 +55,7 @@ function openLightbox(photos, index) {
 function updateLightbox() {
   const p = activeSet[activeIndex];
 
-  lightboxImage.src = `assets/photos/${encodeURIComponent(p.file)}`;
+  lightboxImage.src = `photos/${encodeURIComponent(p.file)}`;
   lightboxImage.alt = p.title;
 
   lightboxTitle.textContent = p.title;
