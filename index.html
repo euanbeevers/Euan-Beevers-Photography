@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171512">
+  <meta name="description" content="Euan Beevers — photography, landscapes, nature and experimentation.">
+  <title>Euan Beevers Photography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Euan Beevers Photography home">
+      <span class="brand-mark">EB</span>
+      <span>EUAN BEEVERS <i>PHOTOGRAPHY</i></span>
+    </a>
+    <nav>
+      <a href="#work">Portfolio</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-image" role="img" aria-label="A photograph from the portfolio"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> PHOTOGRAPHY PORTFOLIO</p>
+        <h1>Welcome to my<br><em>photography site.</em></h1>
+        <p class="hero-intro">See the world through my eyes and maybe you can learn to open your own</p>
+        <a class="text-link" href="#work">Explore the photographs <span>↘</span></a>
+      </div>
+      <div class="hero-note">EUAN BEEVERS <span>·</span> INDEPENDENT PHOTOGRAPHER</div>
+      <div class="hero-index">01 / 04</div>
+    </section>
+
+    <section class="intro-strip">
+      <p>THE WORLD, <span>OBSERVED.</span></p>
+      <p class="intro-small">Nature · Landscapes · Atmosphere · Experimentation</p>
+    </section>
+
+    <section class="portfolio section-wrap" id="work">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">A SELECTION OF MY WORK</p>
+          <h2>My <em>photography.</em></h2>
+        </div>
+        <p class="section-side">Different places, changing light<br>and little things worth noticing.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter photographs">
+        <button class="filter active" data-filter="All">All work <span></span></button>
+        <button class="filter" data-filter="Nature">Nature</button>
+        <button class="filter" data-filter="Landscapes">Landscapes</button>
+        <button class="filter" data-filter="Atmosphere">Atmosphere</button>
+        <button class="filter" data-filter="Experimental">Experimental</button>
+      </div>
+      <div class="gallery" id="gallery" aria-live="polite"></div>
+    </section>
+
+    <section class="about section-wrap" id="about">
+      <div class="about-rule"></div>
+      <div class="about-grid">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+        <div>
+          <h2>Looking a little<br>closer at the <em>ordinary.</em></h2>
+          <p class="about-copy">
+  Hi, my name is Euan Beevers. I'm a photographer from Leeds, England, and I've enjoyed photography ever since I was a child.
+</p>
+
+<p class="about-copy">
+  I enjoy exploring a variety of photographic styles, particularly abstract photography and calm, natural scenes. I love experimenting with different perspectives, colours and editing techniques to create images that are a little different from the ordinary.
+</p>
+
+<p class="about-copy muted">
+  For me, photography is a way of capturing the world as I see it, whether that's through the small details of nature or something more unusual and unexpected. I hope you enjoy looking through my work as much as I've enjoyed creating it. Thank you for taking the time to visit my portfolio!
+</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <p class="eyebrow">THANK YOU FOR LOOKING</p>
+      <h2>Until the next <em>frame.</em></h2>
+      <p>Have a question about a photograph or just want to say hello?</p>
+      <a class="text-link" href="mailto:euanbeevers15@gmail.com">Get in touch <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#top"><span class="brand-mark">EB</span><span>EUAN BEEVERS <i>PHOTOGRAPHY</i></span></a>
+    <span>© <span id="year"></span> Euan Beevers</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" aria-label="Close photograph">×</button>
+  <button class="lightbox-prev" aria-label="Previous photograph">‹</button>
+
+  <div class="lightbox-content">
+    <img src="" alt="">
+
+    <div class="lightbox-caption">
+      <span class="lightbox-title"></span>
+      <span class="lightbox-count"></span>
+    </div>
+
+    <p class="lightbox-description"></p>
+
+    <div class="variation-list" aria-label="Other edits in this series"></div>
+  </div>
+
+  <button class="lightbox-next" aria-label="Next photograph">›</button>
+</div>  <script src="photos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
