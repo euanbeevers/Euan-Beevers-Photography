@@ -26,7 +26,7 @@ nav{display:flex;gap:36px;color:#c8beb0;font-size:12px}nav a:hover,footer a:hove
     background-position: center 54%;
     filter: saturate(.68) brightness(.48);
     opacity: 0;
-    animation: heroSlideshow 44s infinite;
+    animation: heroSlideshow 32s infinite;
 }
 
 .slide-one {
@@ -36,17 +36,17 @@ nav{display:flex;gap:36px;color:#c8beb0;font-size:12px}nav a:hover,footer a:hove
 
 .slide-two {
     background-image: url('photos/IMG_0724.JPG');
-    animation-delay: -11s;
+    animation-delay: -8s;
 }
 
 .slide-three {
     background-image: url('photos/IMG_7367.JPG');
-    animation-delay: -22s;
+    animation-delay: -15s;
 }
 
 .slide-four {
     background-image: url('photos/IMG_6123.JPG');
-    animation-delay: -33s;
+    animation-delay: -22s;
 }
 
 @keyframes heroSlideshow {
