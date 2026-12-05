@@ -12,7 +12,7 @@ button{font:inherit}
 nav{display:flex;gap:36px;color:#c8beb0;font-size:12px}nav a:hover,footer a:hover{color:var(--accent)}
 .menu-toggle{display:none;background:none;border:0;color:var(--text);font-size:21px}
 .hero{height:min(720px,78vw);min-height:570px;position:relative;overflow:hidden;display:flex;align-items:center;padding:0 11%}
-.hero-image{position:absolute;inset:0;background-image:url('assets/photos/IMG_5216.JPG');background-size:cover;background-position:center 54%;filter:saturate(.68) brightness(.62);transform:scale(1.015)}
+.hero-image{position:absolute;inset:0;background-image:url('photos/IMG_5216.JPG');background-size:cover;background-position:center 54%;filter:saturate(.68) brightness(.62);transform:scale(1.015)}
 .hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,14,12,.91) 0%,rgba(15,14,12,.72) 40%,rgba(15,14,12,.12) 100%),linear-gradient(0deg,rgba(15,14,12,.35),transparent 45%)}
 .hero-copy{position:relative;z-index:1;max-width:610px;margin-top:-12px}
 .eyebrow{font-size:9px;letter-spacing:.23em;color:var(--accent);font-weight:600;margin:0 0 22px}
