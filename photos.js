@@ -149,7 +149,7 @@ const PHOTOS = [
     "category": "Landscapes",
     "series": null,
     "title": "Lone rocks",
-    "description": " at Dyrhólaey, Iceland (Incase you were wondering)"
+    "description": "at Dyrhólaey, Iceland (Incase you were wondering)"
   },
   {
     "file": "IMG_8073.jpg",
