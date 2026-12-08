@@ -21,7 +21,7 @@ const PHOTOS = [
     "category": "Landscapes",
     "series": null,
     "title": "Falls",
-    "description": ""
+    "description": "at Skógafoss, a waterfall in Iceland (Incase you were wondering)"
   },
   {
     "file": "Purple.jpg",
@@ -261,7 +261,7 @@ const PHOTOS = [
     "category": "Landscapes",
     "series": null,
     "title": "Falls.2",
-    "description": ""
+    "description": "at Skógafoss, a waterfall in Iceland (Incase you were wondering)"
   },
   {
     "file": "IMG_4550.jpg",
