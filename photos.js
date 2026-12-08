@@ -149,7 +149,7 @@ const PHOTOS = [
     "category": "Landscapes",
     "series": null,
     "title": "Lone rocks",
-    "description": ""
+    "description": " at Dyrhólaey, Iceland (Incase you were wondering)"
   },
   {
     "file": "IMG_8073.jpg",
@@ -197,7 +197,7 @@ const PHOTOS = [
     "category": "Landscapes",
     "series": null,
     "title": "High veiw",
-    "description": ""
+    "description": "at Loftsalahellir Cave looking out towards Dyrhólaey, Iceland (Incase you were wondering)"
   },
   {
     "file": "IMG_6857.JPG",
@@ -309,7 +309,7 @@ const PHOTOS = [
     "category": "Landscapes",
     "series": null,
     "title": "Merge",
-    "description": ""
+    "description": "at Sólheimajökull, Iceland (Incase you were wondering)"
   },
   {
     "file": "IMG_8007.jpg",
